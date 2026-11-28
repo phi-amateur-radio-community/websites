@@ -17,7 +17,7 @@
         <link rel="alternate" hreflang="zh-TW" href="https://www.phiarc.org/zh-TW/">
         <script type="application/ld+json">
             {
-                "@content": "schema.org",
+                "@context": "https://schema.org",
                 "@type": "Organization",
                 "name": "Phiarc",
                 "accessibilityAPI": "ARIA",
@@ -50,19 +50,11 @@
                     <label for="language-select" class="visually-hidden">Select Language</label>
                     <select id="language-select">
                         <option value="en-US">English(United States)</option>
-                        <option value="zh-CN">简体中文(中国大陆)</option>
-                        <option value="zh-CN">繁體中文(中國臺灣)</option>
                     </select>
                     <label for="language-confirm" class="visually-hidden">Confirm Change Language</label>
                     <button id="language-confirm">Confirm</button>
                 </div>
             </div>
-            <nav class="nav">
-                <a href="/en-US/" aria-current="page" class="text-color">Home</a>
-                <a href="/en-US/proj/" class="text-color">Projects</a>
-                <a href="/en-US/pubs/" class="text-color">Publications</a>
-                <a href="/en-US/docs/" class="text-color">Documents</a>
-            </nav>
         </header>
         <main class="transparency">
             <section>
@@ -85,7 +77,7 @@
             </section>
         </main>
         <footer>
-            <p>Copyright &copy; 2026 Phiarc Team and St Rangeset. All rights reserved.</p>
+            <p>Copyright &copy; 2026 PhiARC. Licensed under <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></p>
             <a href="/privacy.html" class="a-color">Privacy Policy</a>
             <a href="/terms.html" class="a-color">Terms of Service</a>
             <a href="/accessibility.html" class="a-color">Accessibility Statement</a>
