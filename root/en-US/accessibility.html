@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PhiARC | Accessibility</title> 
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+        <link rel="manifest" href="/site.webmanifest">
+        <meta name="description" content="Accessibility page of PhiARC">
+        <meta name="accessibility" content="WCAG 2.2 AAA">
+        <link rel="canonical" href="https://www.phiarc.org/en-US/accessibility">
+        <link rel="alternate" hreflang="x-default" href="https://www.phiarc.org/en-US/accessibility">
+        <link rel="alternate" hreflang="en-US" href="https://www.phiarc.org/en-US/accessibility">
+        <link rel="alternate" hreflang="zh-CN" href="https://www.phiarc.org/zh-CN/accessibility">
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "WebPage",
+                "name": "Accessibility",
+                "url": "https://www.phiarc.org/en-US",
+                "inLanguage": "en-US",
+                "logo": "https://www.phiarc.org/logo.svg",
+                "description": "Home page of PhiARC.",
+                "isPartOf": {
+                    "@type": "WebSite",
+                    "name": "PhiARC",
+                    "url": "https://www.phiarc.org/"
+                }
+            }
+        </script>
+        <meta name="color-scheme" content="light dark">
+        <link rel="stylesheet" type="text/css" href="/css/common.css">
+        <link rel="stylesheet" type="text/css" href="/css/form.css">
+        <style>
+            input {
+                width: 60px;
+            }
+
+            .color-actions {
+                display: flex;
+            }
+
+            .color-actions button {
+                flex: 1;
+                margin: 10px;
+            }
+        </style>
+        <script src="/javascript/common/accessibility.js"></script>
+        <script src="/javascript/pages/accessibility.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <div class="menu">                
+                <div class="logo">
+                    <img src="/logo.svg" alt="PhiARC Logo">
+                    <span>PhiARC</span>
+                </div>
+            </div>
+        </header>
+        <main>
+            <form id="color-settings">
+                <fieldset>
+                    <legend>Custom colors</legend>
+
+                    <label for="primary-color">
+                        <span>Primary color</span>
+                        <input type="color" id="primary-color" value="#FFFFFF">
+                    </label>
+
+                    <label for="last-color">
+                        <span>Secondary color</span>
+                        <input type="color" id="last-color" value="#51B3F9">
+                    </label>
+
+                    <label for="focus-color">
+                        <span>Focused color</span>
+                        <input type="color" id="focus-color" value="#9D00FF">
+                    </label>
+
+                    <label for="background-color">
+                        <span>Background color</span>
+                        <input type="color" id="background-color" value="#000000">
+                    </label>
+
+                    <label for="last-background-color">
+                        <span>Secondary background</span>
+                        <input type="color" id="last-background-color" value="#000000">
+                    </label>
+                </fieldset>
+
+                <div class="color-actions">
+                    <button type="submit">Save</button>
+                    <button type="button" id="reset-colors">Reset</button>
+                </div>
+            </form>
+        </main>
+        <footer>
+            <p>Copyright &copy; 2026 PhiARC. Licensed under <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></p>
+            <a href="/privacy.html">Privacy Policy</a> |
+            <a href="/terms.html">Terms of Service</a> |
+            <a href="/accessibility.html">Accessibility</a>
+        </footer>
+    </body>
+</html>

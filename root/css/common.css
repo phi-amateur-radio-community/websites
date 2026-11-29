@@ -1,15 +1,17 @@
 :root {
     --primary-color: #2D404F;
     --last-color: #154743;
+    --focus-color: #8000FF;
     --background-color: #EBEBEB;
     --last-background-color: #DEDEDE;
-    --bottom-line: 0;
+    --border-line: 0;
 }
 
 @media (prefers-color-scheme: dark) {
     :root {
         --primary-color: #60CAD6;
         --last-color: #52CBD9;
+        --focus-color: #00FFEE;
         --background-color: #242424;
         --last-background-color: #1A1A1A;
     }
@@ -18,10 +20,11 @@
 @media (prefers-color-scheme: light) and (prefers-contrast: more) {
     :root {
         --primary-color: #000000;
-        --last-color: #0095ff;
+        --last-color: #000000;
+        --focus-color: #4E00FF;
         --background-color: #FFFFFF;
         --last-background-color: #FFFFFF;
-        --bottom-line: 2px solid var(--last-color);
+        --border-line: 2px solid var(--last-color);
     }
 }
 
@@ -29,13 +32,18 @@
     :root {
         --primary-color: #FFFFFF;
         --last-color: #51B3F9;
+        --focus-color: #9F00FF;
         --background-color: #000000;
         --last-background-color: #000000;
-        --bottom-line: 2px solid var(--last-color);
+        --border-line: 2px solid var(--last-color);
     }
 }
 
-* {
+*:focus-visible {
+    outline-color: var(--focus-color);
+}
+
+body {
     color: var(--primary-color);
     background-color: var(--background-color);
     font-family: sans-serif;
@@ -51,14 +59,14 @@ h1 {
 
 a {
     color: var(--last-color);
-    text-decoration: none;
     font-weight: bold;
 }
 
 p {
     line-height: 1.8;
     margin-bottom: 2em;
-    font-size: x-small;
+    font-size: medium;
+    hyphens: auto;
 }
 
 body {
@@ -70,7 +78,7 @@ header {
     display: flex;
     flex-direction: column;
 
-    border-bottom: var(--bottom-line);
+    border-bottom: var(--border-line);
 
     .menu {
         display: flex;
@@ -106,9 +114,9 @@ header {
 }
 
 main {
-    max-width: 900px;
-    padding: 0 64px;
-    margin: auto auto;
+    max-width: 80ch;
+    padding-inline: clamp(1rem, 5vw, 4rem);
+    margin: 30px auto;
 }
 
 footer {
