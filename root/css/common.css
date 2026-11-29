@@ -53,10 +53,6 @@ h1, h2 {
     text-align: center;
 }
 
-h1 {
-    font-size: x-large;
-}
-
 a {
     color: var(--last-color);
     font-weight: bold;
